@@ -10,9 +10,9 @@
 
 [Pioneer](https://pioneer-frontend-sigma.vercel.app) | `⭐ Stars: 0` • `🖇️ Forks: 0` • `🗓️ 2026`
 
-Full-stack field service report management application. Built with React/TypeScript/TanStack Query on the frontend and Express/Prisma on the backend. Features functionalities for creating and managing reports and Bible students, as well as reviewing report stats with real-time updates as data changes and responsive design ensuring a seamless cross-device experience.
+Full-stack field service report management application. Built with React/TypeScript/TanStack Query on the frontend and Express/Prisma on the backend. Features functionalities for creating and managing reports and Bible students, as well as reviewing report stats with real-time updates as data changes and responsive design ensuring a seamless cross-device user experience.
 
-**Tools:** `React` `TypeScript` `Tailwind CSS` `Express` `Prisma`
+**Tools:** `React` `TypeScript` `Tailwind CSS` `Express` `Prisma` `PostgreSQL`
 
 #
 
@@ -61,8 +61,9 @@ A web application that lets users upload a song and automatically separates it i
 ![JavaScript](https://img.shields.io/badge/JavaScript-111111?logo=javascript&logoColor=F7DF1E&style=for-the-badge)
 ![HTML5](https://img.shields.io/badge/HTML-121212?logo=html5&logoColor=E34F26&style=for-the-badge)
 ![CSS3](https://img.shields.io/badge/CSS-151515?logo=css&logoColor=1572B6&style=for-the-badge)
-![C++](https://img.shields.io/badge/C++-161B22?logo=cplusplus&logoColor=659AD2&style=for-the-badge)
 ![Sass/SCSS](https://img.shields.io/badge/SCSS-101010?logo=sass&logoColor=CC6699&style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-171717?style=for-the-badge&logo=databricks&logoColor=20C997)
+![C++](https://img.shields.io/badge/C++-161B22?logo=cplusplus&logoColor=659AD2&style=for-the-badge)
 
 
 **Web Technologies**: <br>
@@ -93,7 +94,7 @@ A web application that lets users upload a song and automatically separates it i
 
 ### 📊 GitHub Stats:
 
-_[Last updated: 19-07-26 | 07:40:45]_
+[Last updated: 07-08-26 | 12:00]
 
 <div>
 
