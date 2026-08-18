@@ -101,7 +101,7 @@ A web application that lets users upload a song and automatically separates it i
 **Activities:**
 ```
 Total Stars:     0
-Total Commits:   50+ (2026)
+Total Commits:   100+ (2026)
 Total PRs:       3
 Total Repos:     20+
 Contributions:   150+
