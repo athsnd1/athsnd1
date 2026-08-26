@@ -8,7 +8,15 @@
 
 ### 🗃️ Projects:
 
-[Pioneer](https://pioneer-frontend-sigma.vercel.app) | `⭐ Stars: 0` • `🖇️ Forks: 0` • `🗓️ 2026`
+[NetWatch](https://netwatch-frontend-seven.vercel.app) | `🗓️ 2026` • `✅ Completed` • `🖥️`
+
+Network monitoring application designed to help users keep track of connected devices and their availability. Built with React and TypeScript, with an Express and Prisma backend. Supports device management, multiple monitoring protocols including ICMP, TCP, HTTP, HTTPS, and SNMP, status tracking, and a responsive dashboard for viewing network activity.
+
+**Tools:** `React` `TypeScript` `Tailwind CSS` `Express` `Prisma` `NeonDB`
+
+#
+
+[Pioneer](https://pioneer-frontend-sigma.vercel.app) | `🗓️ 2026` • `✅ Completed` • `📖`
 
 Full-stack field service report management application. Built with React/TypeScript/TanStack Query on the frontend and Express/Prisma on the backend. Features functionalities for creating and managing reports and Bible students, as well as reviewing report stats with real-time updates as data changes and responsive design ensuring a seamless cross-device user experience.
 
@@ -16,33 +24,7 @@ Full-stack field service report management application. Built with React/TypeScr
 
 #
 
-[ARS](https://github.com/athsnd1/ARS) | `⭐ Stars: 0` • `🖇️ Forks: 0` • `🗓️ 2025`
-
-An offline GUI flight booking application built with Java, Swing, PostgreSQL and FlatLaf. Allows users to create accounts, log in (as admins or users), manage flights and users (for admins), book flights (for regular users), and also export flight tickets in various file formats.
-
-**Tools:** `Java` `Swing` `PostgreSQL` `FlatLaf` `JDBC` 
-
-#
-
-[PGLens](https://github.com/athsnd1/pglens) | `⭐ Stars: 0` • `🖇️ Forks: 0` • `🗓️ 2026`
-
-A web app for generating insights on parental guidance data for movies and series. Gemini API and Groq fallback AI integration for automated text-based summaries.
-
-**Tools:** `React` `SCSS` `Llama 3.3` `Gemini API`
-
-#
-
-[QURL](https://github.com/athsnd1/QURL) | `⭐ Stars: 0` • `🖇️ Forks: 0` • `🗓️ 2026`
-
-A utility for dynamically generating QR codes from text or URLs. Built using the qrcode.react library. Supports downloads of the generated QR code.
-
-**Tools:** `React` `qrcode.react` `JavaScript` `HTML\CSS`
-
-
-#
-
-
-[Voiceless](https://github.com/athsnd1/Voiceless) | `🗓️ 2026` `🔄 Ongoing` `🎼`
+[Voiceless](https://github.com/athsnd1/Voiceless) | `🗓️ 2026` • `🔄 Ongoing` • `🎼`
 
 A web application that lets users upload a song and automatically separates it into individual audio stems such as vocals and instrumentals using an AI model. 
 
@@ -50,6 +32,11 @@ A web application that lets users upload a song and automatically separates it i
 
 #
 
+[ARS](https://github.com/athsnd1/ARS) | `🗓️ 2025` • `✅ Completed` • `✈️`
+
+An offline GUI flight booking application built with Java, Swing, PostgreSQL and FlatLaf. Allows users to create accounts, log in (as admins or users), manage flights and users (for admins), book flights (for regular users), and also export flight tickets in various file formats.
+
+**Tools:** `Java` `Swing` `PostgreSQL` `FlatLaf` `JDBC` 
 
 ---
 
@@ -61,9 +48,7 @@ A web application that lets users upload a song and automatically separates it i
 ![JavaScript](https://img.shields.io/badge/JavaScript-111111?logo=javascript&logoColor=F7DF1E&style=for-the-badge)
 ![HTML5](https://img.shields.io/badge/HTML-121212?logo=html5&logoColor=E34F26&style=for-the-badge)
 ![CSS3](https://img.shields.io/badge/CSS-151515?logo=css&logoColor=1572B6&style=for-the-badge)
-![Sass/SCSS](https://img.shields.io/badge/SCSS-101010?logo=sass&logoColor=CC6699&style=for-the-badge)
 ![SQL](https://img.shields.io/badge/SQL-171717?style=for-the-badge&logo=databricks&logoColor=20C997)
-![C++](https://img.shields.io/badge/C++-161B22?logo=cplusplus&logoColor=659AD2&style=for-the-badge)
 
 
 **Web Technologies**: <br>
@@ -71,8 +56,9 @@ A web application that lets users upload a song and automatically separates it i
 ![Express.js](https://img.shields.io/badge/Express.js-171717?logo=express&logoColor=FFFFFF&style=for-the-badge)
 ![Node.js](https://img.shields.io/badge/Node.js-1C1A1A?style=for-the-badge&logo=node.js&logoColor=5FA04E)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
+![Sass/SCSS](https://img.shields.io/badge/SCSS-101010?logo=sass&logoColor=CC6699&style=for-the-badge)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-171717?logo=shadcnui&logoColor=white&style=for-the-badge)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-171717?logo=postgresql&logoColor=4169E1&style=for-the-badge)
-![MongoDB](https://img.shields.io/badge/MongoDB-171717?logo=mongodb&logoColor=47A248&style=for-the-badge)
 ![Prisma](https://img.shields.io/badge/Prisma-171717?style=for-the-badge&logo=prisma&logoColor=2D3748)
 ![Framer Motion](https://img.shields.io/badge/Framer%20Motion-171717?logo=framer&logoColor=0055FF&style=for-the-badge)
 
@@ -88,20 +74,19 @@ A web application that lets users upload a song and automatically separates it i
 ![Postman](https://img.shields.io/badge/Postman-1B1B1B?style=for-the-badge&logo=postman&logoColor=FF6C37)
 
 
-
 ---
 
 
 ### 📊 GitHub Stats:
 
-[Last updated: 07-08-26 | 12:00]
+[Last updated: 26-08-26 | 11:50AM]
 
 <div>
 
 **Activities:**
 ```
 Total Stars:     0
-Total Commits:   100+ (2026)
+Total Commits:   110+ (2026)
 Total PRs:       3
 Total Repos:     20+
 Contributions:   150+
