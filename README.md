@@ -8,6 +8,14 @@
 
 ### 🗃️ Projects:
 
+[Courtly](#) | `🗓️ 2026` • `🚧 In Progress` • `⚖️`
+
+Legal case management application designed to help law firms organize and manage cases, lawyers, documents, tasks, hearings, and case activity in one place. Built with React and TypeScript, with an Express and Prisma backend. Supports firm management, case assignment, document management, task tracking, hearing schedules, notes, and role-based access for lawyers and administrators.
+
+**Tools:** `React` `TypeScript` `Tailwind CSS` `Express` `Prisma` `PostgreSQL` `Clerk`
+
+#
+
 [NetWatch](https://netwatch-frontend-seven.vercel.app) | `🗓️ 2026` • `✅ Completed` • `🖥️`
 
 Network monitoring application designed to help users keep track of connected devices and their availability. Built with React and TypeScript, with an Express and Prisma backend. Supports device management, multiple monitoring protocols including ICMP, TCP, HTTP, HTTPS, and SNMP, status tracking, and a responsive dashboard for viewing network activity.
