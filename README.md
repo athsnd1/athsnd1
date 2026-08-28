@@ -65,22 +65,26 @@ An offline GUI flight booking application built with Java, Swing, PostgreSQL and
 ![Node.js](https://img.shields.io/badge/Node.js-1C1A1A?style=for-the-badge&logo=node.js&logoColor=5FA04E)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
 ![Sass/SCSS](https://img.shields.io/badge/SCSS-101010?logo=sass&logoColor=CC6699&style=for-the-badge)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-171717?logo=shadcnui&logoColor=white&style=for-the-badge)
+![Shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-171717?logo=shadcnui&logoColor=white&style=for-the-badge)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-171717?logo=postgresql&logoColor=4169E1&style=for-the-badge)
 ![Prisma](https://img.shields.io/badge/Prisma-171717?style=for-the-badge&logo=prisma&logoColor=2D3748)
-![Framer Motion](https://img.shields.io/badge/Framer%20Motion-171717?logo=framer&logoColor=0055FF&style=for-the-badge)
+![Redis](https://img.shields.io/badge/Redis-171717?logo=redis&logoColor=DC382D&style=for-the-badge)
+![Neon](https://img.shields.io/badge/Neon-171717?logo=neon&logoColor=00E599&style=for-the-badge)
+![React Query](https://img.shields.io/badge/React_Query-171717?logo=reactquery&logoColor=FF4154&style=for-the-badge)
 
 
 **Developer Tools**: <br>
 ![Git](https://img.shields.io/badge/Git-111111?logo=git&logoColor=F05032&style=for-the-badge)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-171717?logo=githubactions&logoColor=2088FF&style=for-the-badge)
 ![Vercel](https://img.shields.io/badge/Vercel-121212?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-171717?logo=netlify&logoColor=00C7B7&style=for-the-badge)
 ![Render](https://img.shields.io/badge/Render-171717?style=for-the-badge&logo=render&logoColor=46E3B7)
-![Vite](https://img.shields.io/badge/Vite-161616?style=for-the-badge&logo=vite&logoColor=8B5CF6)
-![Linux](https://img.shields.io/badge/Linux-171717?style=for-the-badge&logo=linux&logoColor=FCC624)
-![Nginx](https://img.shields.io/badge/Nginx-1F1F1F?style=for-the-badge&logo=nginx&logoColor=009639)
+![Docker](https://img.shields.io/badge/Docker-171717?logo=docker&logoColor=2496ED&style=for-the-badge)
 ![Postman](https://img.shields.io/badge/Postman-1B1B1B?style=for-the-badge&logo=postman&logoColor=FF6C37)
-
+![Vitest](https://img.shields.io/badge/Vitest-171717?logo=vitest&logoColor=FCC72B&style=for-the-badge)
+![Vite](https://img.shields.io/badge/Vite-161616?style=for-the-badge&logo=vite&logoColor=8B5CF6)
+![Clerk](https://img.shields.io/badge/Clerk-171717?logo=clerk&logoColor=6C47FF&style=for-the-badge)
+![Framer Motion](https://img.shields.io/badge/Framer%20Motion-171717?logo=framer&logoColor=0055FF&style=for-the-badge)
+![Figma](https://img.shields.io/badge/Figma-171717?logo=figma&logoColor=F24E1E&style=for-the-badge)
 
 ---
 
@@ -93,10 +97,9 @@ An offline GUI flight booking application built with Java, Swing, PostgreSQL and
 
 **Activities:**
 ```
-Total Stars:     0
 Total Commits:   110+ (2026)
 Total PRs:       3
-Total Repos:     20+
+Total Repos:     25+
 Contributions:   150+
 ```
 
