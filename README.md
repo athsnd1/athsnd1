@@ -1,7 +1,7 @@
 ### 👋 Hey there! I'm Attah
 
 ##
-
+<img alt="coding-gif" src="https://github.com/franzego/franzego/blob/main/transparent_gitgif.gif" />
 3rd-year CS student | Exploring web development | Building personal and academic projects | Open to new opportunities and collaborations
 
 ---
