@@ -32,13 +32,6 @@ Full-stack field service report management application. Built with React/TypeScr
 
 #
 
-[Voiceless](https://github.com/athsnd1/Voiceless) | `🗓️ 2026` • `🔄 Ongoing` • `🎼`
-
-A web application that lets users upload a song and automatically separates it into individual audio stems such as vocals and instrumentals using an AI model. 
-
-**Tools:** `React` `FastAPI` `Spleeter/demucs` `FFMpeg` 
-
-#
 
 [ARS](https://github.com/athsnd1/ARS) | `🗓️ 2025` • `✅ Completed` • `✈️`
 
