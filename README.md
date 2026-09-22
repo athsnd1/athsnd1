@@ -8,7 +8,7 @@
 
 ### 🗃️ Projects:
 
-[Courtly](#) | `🗓️ 2026` • `🚧 In Progress` • `⚖️`
+[Courtly](https://github.com/athsnd1/courtly) | `🗓️ 2026` • `✅ Completed` • `⚖️`
 
 Legal case management application designed to help law firms organize and manage cases, lawyers, documents, tasks, hearings, and case activity in one place. Built with React and TypeScript, with an Express and Prisma backend. Supports firm management, case assignment, document management, task tracking, hearing schedules, notes, and role-based access for lawyers and administrators.
 
@@ -16,7 +16,7 @@ Legal case management application designed to help law firms organize and manage
 
 #
 
-[NetWatch](https://netwatch-frontend-seven.vercel.app) | `🗓️ 2026` • `✅ Completed` • `🖥️`
+[NetWatch](https://github.com/athsnd1/netwatch) | `🗓️ 2026` • `✅ Completed` • `🖥️`
 
 Network monitoring application designed to help users keep track of connected devices and their availability. Built with React and TypeScript, with an Express and Prisma backend. Supports device management, multiple monitoring protocols including ICMP, TCP, HTTP, HTTPS, and SNMP, status tracking, and a responsive dashboard for viewing network activity.
 
@@ -24,7 +24,7 @@ Network monitoring application designed to help users keep track of connected de
 
 #
 
-[Pioneer](https://pioneer-frontend-sigma.vercel.app) | `🗓️ 2026` • `✅ Completed` • `📖`
+[Pioneer](https://github.com/athsnd1/pioneer) | `🗓️ 2026` • `✅ Completed` • `📖`
 
 Full-stack field service report management application. Built with React/TypeScript/TanStack Query on the frontend and Express/Prisma on the backend. Features functionalities for creating and managing reports and Bible students, as well as reviewing report stats with real-time updates as data changes and responsive design ensuring a seamless cross-device user experience.
 
