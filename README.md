@@ -2,7 +2,7 @@
 
 ##
 <img alt="coding-gif" src="https://github.com/franzego/franzego/blob/main/transparent_gitgif.gif" />
-3rd-year CS student | Exploring web development | Building personal and academic projects | Open to new opportunities and collaborations
+4th-year CS student | Full-Stack Developer | Building personal and academic projects | Open to new opportunities and collaborations
 
 ---
 
@@ -10,7 +10,7 @@
 
 [Courtly](https://github.com/athsnd1/courtly) | `🗓️ 2026` • `✅ Completed` • `⚖️`
 
-Legal case management application designed to help law firms organize and manage cases, lawyers, documents, tasks, hearings, and case activity in one place. Built with React and TypeScript, with an Express and Prisma backend. Supports firm management, case assignment, document management, task tracking, hearing schedules, notes, and role-based access for lawyers and administrators.
+Legal case management application built with React, TypeScript, Express, and Prisma. Supports firm and case management, lawyer assignments, document management, task tracking, hearing schedules, case notes, and role-based access for lawyers and administrators.
 
 **Tools:** `React` `TypeScript` `Tailwind CSS` `Express` `Prisma` `PostgreSQL` `Clerk`
 
@@ -18,7 +18,7 @@ Legal case management application designed to help law firms organize and manage
 
 [NetWatch](https://github.com/athsnd1/netwatch) | `🗓️ 2026` • `✅ Completed` • `🖥️`
 
-Network monitoring application designed to help users keep track of connected devices and their availability. Built with React and TypeScript, with an Express and Prisma backend. Supports device management, multiple monitoring protocols including ICMP, TCP, HTTP, HTTPS, and SNMP, status tracking, and a responsive dashboard for viewing network activity.
+Network monitoring application built with React, TypeScript, Express, and Prisma. Supports device management, ICMP, TCP, HTTP(S), and SNMP monitoring, real-time status tracking, and a responsive dashboard for viewing network activity.
 
 **Tools:** `React` `TypeScript` `Tailwind CSS` `Express` `Prisma` `NeonDB`
 
@@ -26,7 +26,7 @@ Network monitoring application designed to help users keep track of connected de
 
 [Pioneer](https://github.com/athsnd1/pioneer) | `🗓️ 2026` • `✅ Completed` • `📖`
 
-Full-stack field service report management application. Built with React/TypeScript/TanStack Query on the frontend and Express/Prisma on the backend. Features functionalities for creating and managing reports and Bible students, as well as reviewing report stats with real-time updates as data changes and responsive design ensuring a seamless cross-device user experience.
+Full-stack field service report management application built with React, TypeScript, TanStack Query, Express, and Prisma. Supports creating and managing reports and Bible students, viewing report statistics with real-time updates, and responsive cross-device experiences.
 
 **Tools:** `React` `TypeScript` `Tailwind CSS` `Express` `Prisma` `PostgreSQL`
 
@@ -35,7 +35,7 @@ Full-stack field service report management application. Built with React/TypeScr
 
 [ARS](https://github.com/athsnd1/ARS) | `🗓️ 2025` • `✅ Completed` • `✈️`
 
-An offline GUI flight booking application built with Java, Swing, PostgreSQL and FlatLaf. Allows users to create accounts, log in (as admins or users), manage flights and users (for admins), book flights (for regular users), and also export flight tickets in various file formats.
+Offline flight booking application built with Java, Swing, PostgreSQL, and FlatLaf. Supports user authentication, role-based access, flight and user management for admins, flight booking for users, and ticket exports in multiple file formats.
 
 **Tools:** `Java` `Swing` `PostgreSQL` `FlatLaf` `JDBC` 
 
@@ -84,16 +84,16 @@ An offline GUI flight booking application built with Java, Swing, PostgreSQL and
 
 ### 📊 GitHub Stats:
 
-[Last updated: 26-08-26 | 11:50AM]
+[Last updated: 12-10-26 | 04:10PM]
 
 <div>
 
 **Activities:**
 ```
-Total Commits:   110+ (2026)
+Total Commits:   120+ (2026)
 Total PRs:       3
-Total Repos:     25+
-Contributions:   150+
+Total Repos:     29
+Contributions:   250+
 ```
 
 <br/>
@@ -108,7 +108,7 @@ Contributions:   150+
 
 ### <img src='https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif' width="60px" height="30px"> Connect With Me:
 
-[![Email](https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=D14836)](mailto:athsnd.dev@gmail.com)
+[![Email](https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=D14836)](mailto:attahsundayjr@gmail.com)
 [![LeetCode](https://img.shields.io/badge/LeetCode-161616?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/athsnd1/)
 <a href="https://wa.me/+2347011589613" target="_blank">
   <img src="https://img.shields.io/badge/WhatsApp-121212?logo=whatsapp&logoColor=25D366&style=for-the-badge" />
