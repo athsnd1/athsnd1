@@ -32,12 +32,20 @@ Full-stack field service report management application built with React, TypeScr
 
 #
 
+[Voiceless](https://github.com/athsnd1/voiceless) | `🗓️ 2026` • `🚧 In Progress` • `🖥️`
 
-[ARS](https://github.com/athsnd1/ARS) | `🗓️ 2025` • `✅ Completed` • `✈️`
+Web application that removes vocals from a song and returns the instrumental, built with React and FastAPI. Supports song uploads up to 25 MB and instrumental separation through a responsive interface.
 
-Offline flight booking application built with Java, Swing, PostgreSQL, and FlatLaf. Supports user authentication, role-based access, flight and user management for admins, flight booking for users, and ticket exports in multiple file formats.
+**Tools:** `React` `Tailwind CSS` `FastAPI` `TanStack Query` `Axios`
 
-**Tools:** `Java` `Swing` `PostgreSQL` `FlatLaf` `JDBC` 
+#
+
+
+[Chatterbox](https://github.com/athsnd1/chatterbox) | `🗓️ 2026` • `🚧 In Progress` • `💬`
+
+Real-time messaging application built with React, TypeScript, Express, and WebSockets. Supports user authentication, message persistence, and instant message delivery through WebSocket connections, with a responsive interface for seamless communication.
+
+**Tools:** `React` `TypeScript` `Tailwind CSS` `Express` `WebSocket` `PostgreSQL` `Prisma`
 
 ---
 
